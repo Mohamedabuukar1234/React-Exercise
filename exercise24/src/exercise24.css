@@ -79,3 +79,6 @@ button:hover{
     border-radius: 12px;
     padding: 20px;
 }
+.back:hover p{
+    background-color: blue;
+}

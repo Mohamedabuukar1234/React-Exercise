@@ -165,11 +165,11 @@ function Exercise24() {
         {
         submited && (
             <div className='back'>
-                <h1>Student Registration</h1>
-                <p>STUDENT NAME: {studentData.username}</p>
-                <p> STUDENT EMAIL:{studentData.email}</p>
-                <p> STDUENT GRADE:{studentData.gradeLevel}</p>
-                <p> SUBJECT INTEREST:{studentData.subjects}</p>
+                <h1 style={{textTransform : "uppercase"}}>Student Registration</h1>
+                <p style={{textTransform : "uppercase"}}>STUDENT NAME: {studentData.username}</p>
+                <p style={{textTransform : "uppercase"}}> STUDENT EMAIL:{studentData.email}</p>
+                <p style={{textTransform : "uppercase"}}> STDUENT GRADE:{studentData.gradeLevel}</p>
+                <p style={{textTransform : "uppercase"}}> SUBJECT INTEREST:{studentData.subjects}</p>
             </div>
         )
       }
